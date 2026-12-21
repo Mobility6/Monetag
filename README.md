@@ -1,30 +1,16 @@
-# Monetag Integration
+# Monetag Workspace
 
-This repository contains files used for a Monetag website/service-worker integration.
+This repository is retained as a workspace for a future advertising integration.
 
-## Repository contents
+## Current status
 
-- `index.html` — verification markup and service-worker loader configuration.
-- `shortcut.json` — repository shortcut metadata.
-- `.github/` — GitHub configuration.
-- `LICENSE` — license file currently present in the repository.
+The previous Monetag integration has been removed from this repository. The HTML page is now a clean placeholder; the old verification markup, service-worker loader, and bundled service-worker script are no longer part of the current files.
 
-## Important maintenance notes
+## Before adding a new provider
 
-- Keep the Monetag verification value and service-worker configuration exactly as issued in the Monetag dashboard.
-- Before changing the service-worker domain or zone ID, confirm the active values in the Monetag dashboard.
-- Review third-party scripts and their permissions before deploying them to a production website.
-- Never commit passwords, API keys, access tokens, private keys, or other credentials. Store deployment secrets in the hosting provider's secret manager.
-- Test changes on a staging site before deploying them to a live website.
+- Use only the current integration instructions supplied in the provider's official dashboard.
+- Review third-party scripts and their permissions before deploying them.
+- Never commit passwords, API keys, access tokens, private keys, or other credentials.
+- Test changes on a staging site before deploying to a live website.
 
-## Configuration review warning
-
-A repository review found that the configuration referenced by `index.html` does not match the configuration embedded in the checked-in service-worker bundle. Do not deploy this combination until you compare both values with the current instructions in your Monetag dashboard and confirm the intended domain and zone. A successful repository commit does not verify that the ad integration is active or safe.
-
-## Deployment
-
-Deploy this repository only to the domain or hosting project intended for this Monetag integration. Confirm that the deployed verification file is reachable at the exact path required by Monetag.
-
-## Status
-
-This README documents the current repository structure. It does not certify that the integration is active, approved, or earning revenue.
+This repository does not currently certify an active advertising integration or revenue generation.
